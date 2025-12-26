@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/home.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SC Waste Bin</title>
+</head>
+<body>
+    <div id="ilias">
+        <h1 id="iliasTitle">
+            Smart City Waste Bin<br>
+            Live View
+        </h1>
+        <svg id="rivaldo" class="empty" width="256" height="256" viewBox="0 0 256 256">
+            <circle class="bg"></circle>
+            <circle class="fg"></circle>
+        </svg>
+        <h1 id="lukas">0%</h1>
+    </div>
+    <button id="rivaldoIliasLukas" onclick="reset()">Reset</button>
+    <!-- <button onclick="test()">test</button> -->
+
+    <p id="rivaldoData" hidden data-percentagefilled="<%= data.percentageFilled %>"></p>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.6.2/socket.io.js"></script>
+    <script src="/home.js"></script>
+</body>
+</html>
